@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AxeMax</title>
+<style>
+body {
+  background: #101010;
+  color: white;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  text-align: center;
+}
+button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 18px 55px;
+  border-radius: 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div>
+  <h1>AxeMax</h1>
+  <p>Davom etish uchun bosing</p>
+  <button onclick="playMusic()">BOSISH</button>
+  <audio id="music" src="music.mp3"></audio>
+</div>
+<script>
+function playMusic() {
+  const music = document.getElementById("music");
+  music.play();
+}
+</script>
+</body>
+</html>
